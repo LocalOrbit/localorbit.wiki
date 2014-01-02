@@ -1,5 +1,8 @@
 # Payments
 
+See these user flows for different financial/payment scenarios (you will need to log in to a localorbit account for google apps (collectiveidea@localorb.it):
+https://sites.google.com/a/localorb.it/local-orbit-documentation-site/home/lo3-processes/interaction-points/financials
+
 ## Types
 
 * Buyer pays Local Orbit
