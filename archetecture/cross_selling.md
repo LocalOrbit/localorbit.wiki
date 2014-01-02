@@ -23,7 +23,7 @@ Chosen both at the market and seller level
 
 Add:
 * Curate/Invite/Approve for Markets (Market can choose which sellers allowed to cross sell.
-* Differentiate between market opt in and seller opt it
+* Differentiate between market opt in and seller opt in
 
 Market can choose to lock out delivery times 
 * this is more typically a seller choice - when they aren't available to provide products
