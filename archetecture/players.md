@@ -42,3 +42,9 @@
 
 * Add new organizations
 * Anything an member organization can do
+
+Current draft of top level permissions breakdown:
+https://docs.google.com/a/localorb.it/spreadsheet/ccc?key=0ApXanUsILBArdGgwUjh3OVhyQ3UwWXM3dEFjdE5OSnc&usp=sharing
+
+Earlier matrix of granular permissions:
+https://docs.google.com/a/localorb.it/spreadsheet/ccc?key=0ApXanUsILBArdEl2VEJSdGFQbXl2Z0NFLWV6YWxWTlE&usp=sharing
