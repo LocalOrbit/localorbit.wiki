@@ -1,7 +1,7 @@
 # Payments
 
-See these user flows for different financial/payment scenarios (you will need to log in to a localorbit account for google apps (collectiveidea@localorb.it):
-https://sites.google.com/a/localorb.it/local-orbit-documentation-site/home/lo3-processes/interaction-points/financials
+Top level description of money and out of Local Orbit:
+https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8d876c7b3a2cce3faef4304623d1
 
 ## Types
 
