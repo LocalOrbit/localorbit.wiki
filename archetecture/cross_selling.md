@@ -44,3 +44,6 @@ Who will pay them?
 
 * right now they are charged to buyers - either as percentage of order or flat fee
 * future, should be either to buyers, market or seller - depending on who requests the delivery - and as we add third party delivery services
+
+Diagram with cross-selling relationships - sellers, markets, institutions, delivery service providers:
+https://www.evernote.com/shard/s19/sh/2b4482b5-1465-4483-b77e-2c0d26b69a4b/d74f649bf6b289500957eb101510b1fa
