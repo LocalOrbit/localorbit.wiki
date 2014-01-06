@@ -6,4 +6,5 @@ Welcome to the localorbit wiki!
 * [[Orders|orders]]
 * [[Payments|payments]]
 * [[Players|players]]
+* [[Financials|financials]]
 
