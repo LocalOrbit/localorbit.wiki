@@ -1,6 +1,8 @@
 # Financial High Level Overview
 This is a high level overview of the required financial functionality and features on the Local Orbit site. This is based on current practices as well as the financial revision that was not completed in 2013. The overview is organized to show what tasks each type of user performs.
 
+Additional information about money in and out of Local Orbit (cross-referenced in the Payments wiki page):
+https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8d876c7b3a2cce3faef4304623d1
 # Buyers
 Some buyers pay for their orders at checkout. These buyers do not need to see any additional financial information.
 
