@@ -7,7 +7,12 @@ We'd like to see all sellers and markets use LO to support all their market chan
 # Shopping
 When a buyer logs in they are taken directly to the catalog page.  It is designed to function the way chefs are used to ordering, by adding/checking of items from a list.  Obviously, there's more functionality than a spread sheet, but the basic idea of adding quantities to a box without traditional product-based navigation is critical.
 
+There isn't a lot of browsing and discovery, once a buyer starts using the site. Anecdotally, we believe a majoring of buyers use the weekly fresh sheet email to review and make decisions.
+
 We are adding the option for markets to choose from a second interface that is more traditional B2C.  This will be offered to higher level service tiers.
+
+# Featured Promotion
+There is a featured item option for markets to move a particular product, to offer deals, or to promote sellers. This can be much improved.
 
 # Filtering 
 Filtering by delivery day options, by seller, by category.  Future: add some kind of tagging/attribute system for more granular filtering, without being excessive.  Also enable buyers to select account preferences regarding what products they'll see.
