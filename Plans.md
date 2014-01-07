@@ -3,7 +3,8 @@
 Here is the page on our web site with our service plans and features:
 https://localorb.it/homepage/pricing.php
 
-**Key differentiators **
+**Key differentiators**
+
 Start Up: 
 * No custom branding (one pre-selected look); ability to upload logo and custom tag line
 * No discount codes
