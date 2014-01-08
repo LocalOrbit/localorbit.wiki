@@ -26,14 +26,37 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 * Access to payment history (and status?)
 
 # Market Managers
-## Sending Invoices & Entering Receipts
-Some market managers need the ability to send invoices to buyers who have used a purchase order at checkout. The market manager needs to know when an invoice is ready to be sent, and needs to be able to preview, save and download the invoice before sending. The buyer will remit payment to the market manager offline. Then the market manager needs to have the ability to record the payment in the system.
 
-## Paying Sellers
-Some market managers pay their sellers offline. The market manager needs to be able to clearly see how much each seller is owed. The market manager needs to have the ability to record the payment in the system.  In other markets, sellers are paid automatically by Local Orbit. In this case the market manager needs to be able to see the amount of the seller's upcoming payment, and needs to be able to see when the payment has been sent. 
+### Sending Invoices
 
-## Viewing Activity
-Market managers need to be able to download a record of all payments that have come in and out of their market. Market managers also need to be able to see a clear summary of the types and amounts of fees that have come in and out of their marketplace. 
+* Invoices are sent for groups of PO's
+* Needs to know when an invoice is ready to be sent (what?)
+  * Should this say "See PO's marked delivered" ?
+* Preview an invoice before sending
+  * Download (Why is this before sending?)
+  * Save (Why is this different than actually sending?)
+
+### Entering Receipts
+
+* Marks an invoice paid when offline payment is received from buyer
+
+### Paying Sellers
+
+#### Through LO
+
+* Review (approve?) upcoming seller payments (amount, date, and status)
+
+#### Offline Payment
+
+* Review amount owed to each seller
+* Record an offline payment to seller
+
+### Viewing Activity
+
+* View/download past seller payments
+* View/download buyer payments
+* View outstanding invoices
+* View fees summary (type and amounts)
 
 # Admins
 ## Sending Payments to Sellers
