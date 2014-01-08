@@ -64,7 +64,7 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 
 # Admins (LO personnel)
 
-* Review payments to sellers from LO [no approval needed - if item is delivered and no buyer reports problem in 24 hours, the payment is sent in the weekly cycle.  _[EB Note: we'd like this to be fully automated but haven't yet had this built. Perhaps we build this as an automated process, but enable some kind of override option?]_
+* Review payments to sellers from LO [no approval needed - if item is delivered and no buyer reports problem in 24 hours, the payment is sent in the weekly cycle. _[EB Note: we'd like this to be fully automated but haven't yet had this built. Perhaps we build this as an automated process, but enable some kind of review/override option?]_
 * Review payments for delivery and market fees to each Market _[EB Note: we'd like this to be fully automated but haven't yet had this built. Perhaps we build this as an automated process, but enable some kind of override option?]_
   * CC and ACH buyer payments received by LO
 * Review (approve?/set payment date?) payments to be collected from Market
