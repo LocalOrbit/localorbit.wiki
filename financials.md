@@ -42,11 +42,11 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 
 ### Paying Sellers
 
-#### Through LO
+##### Through LO
 
 * Review (approve?) upcoming seller payments (amount, date, and status)
 
-#### Offline Payment
+##### Offline Payment
 
 * Review amount owed to each seller
 * Record an offline payment to seller
