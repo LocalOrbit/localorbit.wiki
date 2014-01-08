@@ -58,15 +58,19 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 * View outstanding invoices
 * View fees summary (type and amounts)
 
-# Admins
-## Sending Payments to Sellers
-For sellers who are paid automatically through the system, admins need a way to verify that the payment amounts are correct.
+# Admins (LO personel)
 
-## Sending Payment to Markets
-For orders that have been paid by ACH or credit card (Local Orbit receives the money), admins need to be able to automatically send the delivery and market fee to the market. Admins need to be able to verify that the payment amount is correct.
-
-## Charging Markets
-Admins need to be able to collect fees from markets, including their monthly service fee, and any Local Orbit or payment processing fee due for orders where the buyer remitted payment directly to the market. Admins need to be able to verify that the amount charged is correct.
-
-## Viewing Activity
-Admins need to be able to download a record of payments that have come into and out of Local Orbit. Admins also need to be able to see a clear summary of the amounts and types of fees that have been received or disbursed. 
+* Review (approve?) payments to sellers from LO
+* Review (approve?) payments for delivery and market fees to each Market
+  * CC and ACH buyer payments received by LO
+* Review (approve?/set payment date?) payments to be collected from Market
+  * Monthly service fee
+  * LO transaction fees for offline payment
+  * Payment processing fees (How would this apply at this stage?)
+  * Combine into one invoice for single payment?
+  * Send invoice for offline payment?
+* View/Download activity
+  * Payments to sellers
+  * Payments by buyers
+  * Payments to/from markets
+* Summary of fees collected (type and amount)
