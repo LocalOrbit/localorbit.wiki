@@ -41,4 +41,4 @@ The individual seller's name is attached to all order receipts, invoices, packin
 # Reporting
 Buyer reporting should tell more than just an order story.  It should show "burn down rates" - how quickly a restaurant goes through a particular item.  For institutions with sustainable and local food service procurement mandates, LO's tools should help purchasers report on their impact.
 
-
+How would the application track this? What incentive would the buyer have to enter extra information into the LO system?
