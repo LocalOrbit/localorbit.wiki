@@ -50,4 +50,7 @@ Link to ACHWorks API documentation: https://www.evernote.com/shard/s19/sh/ff1e09
   * Weekly (currently Wednesdays) - for all orders marked delivered, after a 24 hour waiting period for buyer complaints
 
 * LO Pays Markets (if using LO credit card or ACH services)
- * Weekly (currently Wednesdays) - for all orders marked delivered, after a 24 hour waiting period for buyer complaints
+  * Weekly (currently Wednesdays) - for all orders marked delivered, after a 24 hour waiting period for buyer complaints
+
+* Market pays LO (transaction fees for PO's)
+  * ?
