@@ -8,4 +8,5 @@ Welcome to the localorbit wiki!
 * [[Players|players]]
 * [[Financials|financials]]
 * [[Buyer Experience|buyer experience]]
+* [[Plans|plans]]
 
