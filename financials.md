@@ -17,7 +17,13 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 * Access to payment history (and status?)
 
 # Sellers
-All sellers need to be able to review their upcoming payments so that they can understand when they will be paid, and why they have or have not received payment for an order. Some sellers are paid offline by their market managers, while others are paid automatically by Local Orbit (weekly Wednesdays). They need to be alerted when they receive an automated payment. All sellers need to be able to download a record of their payment history that clearly shows how much they have been paid per item.
+
+* Review upcoming payments (and the orders associated with this payment)
+  * Know where the payment will come from
+  * Receive an alert (email) when an automatic seller payment is made
+* Review status of orders the seller has not been paid for
+* Review orders seller has been paid for
+* Access to payment history (and status?)
 
 # Market Managers
 ## Sending Invoices & Entering Receipts
