@@ -9,6 +9,7 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 ### Paying at checkout (CC or ACH)
 
 * Need to be able to see payment history? _[EB note: this is more of an order history, currently. This is really a design decision when Victor works on the buyer dashboard.  Do we separate all payment and order histories or keep them together?]_
+*They can already see their order history because they have access to view all past orders. for these people order history is the same as payment history.
 
 ### Paying via PO
 
@@ -30,11 +31,12 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 ### Sending Invoices
 
 * One invoice is sent per order
-* Invoices are sent 24 hours after an order is delivered, providing buyers a window to report any problems before the invoices go out. 
+* Invoices are sent 24 hours after an order is delivered, providing buyers a window to report any problems before the invoices go out. _Note: Invoices are sent by the market manager, whenever they decide to send the invoice_
   * Currently it's reliant on sellers or MM's marking an order delivered, but there is a use case for someone printing an invoice to include with a drop off for payment at delivery.  This is more of an edge case, however. 
 * Preview an invoice before sending
   * A MM may want to download and print to deliver an invoice to a customer, rather than, or in addition to, sending by email.
   * Save (Why is this different than actually sending?) _[EB - I don't think it should be - can be changed to Send or Download/Print]_
+  * Institutional buyers need to save the invoices offline, and market managers may need to save offline for their records. 
 
 ### Entering Receipts
 
@@ -46,8 +48,10 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 ##### Through LO
 
 * Review and authorize upcoming seller payments (amount, date, and status) 
-  * MM's should actually initiate the payment to sellers
-  * Will require adequate funds in their account (we collect ACH/credit card payments for orders in advance)
+  * MM's should actually initiate the payment to sellers. 
+     * _this is not the case for the automated seller. payments. The MM does not have to do anything._
+  * Will require adequate funds in their account (we collect ACH/credit card payments for orders in advance). 
+     *_There is never any money transferred between a market manager's account and a seller_
 
 ##### Offline Payment
 
