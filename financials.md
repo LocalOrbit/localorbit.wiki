@@ -9,7 +9,7 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 ### Paying at checkout (CC or ACH)
 
 * Need to be able to see payment history? _[EB note: this is more of an order history, currently. This is really a design decision when Victor works on the buyer dashboard.  Do we separate all payment and order histories or keep them together?]_
-*They can already see their order history because they have access to view all past orders. for these people order history is the same as payment history.
+* They can already see their order history because they have access to view all past orders. For these buyers, order history is the same as payment history.
 
 ### Paying via PO
 
@@ -49,9 +49,9 @@ https://www.evernote.com/shard/s19/sh/26c82ade-4056-477a-9452-1efc0361e1f3/503e8
 
 * Review and authorize upcoming seller payments (amount, date, and status) 
   * MM's should actually initiate the payment to sellers. 
-     * _this is not the case for the automated seller. payments. The MM does not have to do anything._
+     * _this is not the case for the automated seller payments. The MM does not have to do anything & does not initiate these payments because they are paying Local Orbit to do this work for them._
   * Will require adequate funds in their account (we collect ACH/credit card payments for orders in advance). 
-     *_There is never any money transferred between a market manager's account and a seller_
+     * _There is never any money transferred between a market manager's account and a seller's_
 
 ##### Offline Payment
 
