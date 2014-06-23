@@ -5,9 +5,10 @@ deveop is staging (all new pull requests will target)
 
 
 1. Create a topic branch from master
+
 '''
-#> git checkout master
-#> git checkout -b feature-branch-1
+> git checkout master
+> git checkout -b feature-branch-1
 '''
 
 2. Submit a pull request against develop for review
