@@ -1,6 +1,6 @@
 ## Development Workflow
 
-1. Create your new topic branch from master
+1. Create your new topic branch from master:
 
   ```
   > git checkout master
