@@ -17,7 +17,7 @@
   > git pull develop
   > rake deploy:staging
   ```
-4. When the story has been accepted in Pivotal Tracker, submit a pull request against master.
+4. When the story has been accepted in Pivotal Tracker, submit a pull request against _master_.
 5. Deploy production with:
   
   ```
