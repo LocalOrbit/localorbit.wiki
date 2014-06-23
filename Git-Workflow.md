@@ -9,7 +9,7 @@
 
 2. Submit a pull request for your topic branch against _develop_ for review
 
-  **(NOTE: DO NOT DELETE THE BRANCH AFTER IT'S BEEN MERGED TO STAGING!)**
+  **(NOTE: DO NOT DELETE THE BRANCH AFTER IT'S BEEN MERGED TO DEVELOP!)**
 
 3. When the branch has been accepted, deploy _develop_ to staging
 
