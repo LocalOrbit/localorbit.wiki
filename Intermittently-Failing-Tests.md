@@ -6,7 +6,6 @@
        
         (compared using eql?)
       # ./spec/features/market_manager/managing_promotions_spec.rb:224:in `block (4 levels) in <top (required)>'
-
 ***
     (on the cloud VM, Oct 1: )
 
@@ -133,3 +132,20 @@
 
     Finished in 8 minutes 48 seconds (files took 5.14 seconds to load)
     321 examples, 1 failure
+
+***
+
+ 1) Editing advanced pricing deleting a price allows the user to delete multiple prices
+     Failure/Error: sign_in_as(user)
+     Capybara::Poltergeist::TimeoutError:
+       Timed out waiting for response to {"name":"visit","args":["http://market64.localtest.me:57445/users/sign_in"]}. It's possible that this happened because something took a very long time (for example a page load was slow). If so, setting the Poltergeist :timeout option to a higher value will help (see the docs for details). If increasing the timeout does not help, this is probably a bug in Poltergeist - please report it to the issue tracker.
+     # ./vendor/bundle/ruby/2.1.0/gems/poltergeist-1.5.1/lib/capybara/poltergeist/web_socket_server.rb:87:in `rescue in send'
+     # ./vendor/bundle/ruby/2.1.0/gems/poltergeist-1.5.1/lib/capybara/poltergeist/web_socket_server.rb:83:in `send'
+     # ./vendor/bundle/ruby/2.1.0/gems/poltergeist-1.5.1/lib/capybara/poltergeist/server.rb:33:in `send'
+     # ./vendor/bundle/ruby/2.1.0/gems/poltergeist-1.5.1/lib/capybara/poltergeist/browser.rb:270:in `command'
+     # ./vendor/bundle/ruby/2.1.0/gems/poltergeist-1.5.1/lib/capybara/poltergeist/browser.rb:29:in `visit'
+     # ./vendor/bundle/ruby/2.1.0/gems/poltergeist-1.5.1/lib/capybara/poltergeist/driver.rb:89:in `visit'
+     # ./vendor/bundle/ruby/2.1.0/gems/capybara-2.4.1/lib/capybara/session.rb:226:in `visit'
+     # ./vendor/bundle/ruby/2.1.0/gems/capybara-2.4.1/lib/capybara/dsl.rb:51:in `block (2 levels) in <module:DSL>'
+     # ./spec/support/authentication_helpers.rb:9:in `sign_in_as'
+     # ./spec/features/selling/edit_pricing_spec.rb:13:in `block (2 levels) in <top (required)>'
