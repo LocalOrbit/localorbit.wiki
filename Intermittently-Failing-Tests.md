@@ -152,52 +152,48 @@
 
 ***
 
+    https://circleci.com/gh/LocalOrbit/localorbit/262
 
+    1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
+        Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
+          expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
+        # ./spec/features/selling/add_product_spec.rb:508:in `block (3 levels) in <top (required)>'
 
+    Finished in 7 minutes 27 seconds (files took 4.82 seconds to load)
+    274 examples, 1 failure
 
+    ***
 
-https://circleci.com/gh/LocalOrbit/localorbit/262
+      1) Editing a product delivery schedules single market membership allows all delivery schedules to be unselected
+        Failure/Error: sign_in_as(user)
+        Capybara::Poltergeist::TimeoutError:
+          Timed out waiting for response to {"name":"visit","args":["http://market107.localtest.me:52083/users/sign_in"]}. It's possible that this happened because something took a very long time (for example a page load was slow). If so, setting the Poltergeist :timeout option to a higher value will help (see the docs for details). If increasing the timeout does not help, this is probably a bug in Poltergeist - please report it to the issue tracker.
+    https://circleci.com/gh/LocalOrbit/localorbit/260
 
-1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
-    Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
-      expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
-    # ./spec/features/selling/add_product_spec.rb:508:in `block (3 levels) in <top (required)>'
+    1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
+        Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
+          expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
+        # ./spec/features/selling/add_product_spec.rb:508:in `block (3 levels) in <top (required)>'
 
-Finished in 7 minutes 27 seconds (files took 4.82 seconds to load)
-274 examples, 1 failure
+    Finished in 7 minutes 31 seconds (files took 5.07 seconds to load)
+    286 examples, 1 failure
 
-***
+    ***
 
-  1) Editing a product delivery schedules single market membership allows all delivery schedules to be unselected
-    Failure/Error: sign_in_as(user)
-    Capybara::Poltergeist::TimeoutError:
-      Timed out waiting for response to {"name":"visit","args":["http://market107.localtest.me:52083/users/sign_in"]}. It's possible that this happened because something took a very long time (for example a page load was slow). If so, setting the Poltergeist :timeout option to a higher value will help (see the docs for details). If increasing the timeout does not help, this is probably a bug in Poltergeist - please report it to the issue tracker.
-https://circleci.com/gh/LocalOrbit/localorbit/260
+    (on the cloud VM, Oct 1: )
 
-1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
-    Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
-      expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
-    # ./spec/features/selling/add_product_spec.rb:508:in `block (3 levels) in <top (required)>'
+    Failures:
 
-Finished in 7 minutes 31 seconds (files took 5.07 seconds to load)
-286 examples, 1 failure
+      1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
+           Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
+                  expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
+                       # ./spec/features/selling/add_product_spec.rb:486:in `block (3 levels) in <top (required)>'
 
-***
+                       Finished in 34 minutes 2 seconds (files took 8.58 seconds to load)
+                       2164 examples, 1 failure, 3 pending
 
-(on the cloud VM, Oct 1: )
+                       Failed examples:
 
-Failures:
+                       rspec ./spec/features/selling/add_product_spec.rb:477 # Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
 
-  1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
-       Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
-              expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
-                   # ./spec/features/selling/add_product_spec.rb:486:in `block (3 levels) in <top (required)>'
-
-                   Finished in 34 minutes 2 seconds (files took 8.58 seconds to load)
-                   2164 examples, 1 failure, 3 pending
-
-                   Failed examples:
-
-                   rspec ./spec/features/selling/add_product_spec.rb:477 # Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
-
-                   Randomized with seed 13331
+                       Randomized with seed 13331
