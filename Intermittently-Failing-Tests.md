@@ -134,8 +134,7 @@
     321 examples, 1 failure
 
 ***
-
- 1) Editing advanced pricing deleting a price allows the user to delete multiple prices
+    1) Editing advanced pricing deleting a price allows the user to delete multiple prices
      Failure/Error: sign_in_as(user)
      Capybara::Poltergeist::TimeoutError:
        Timed out waiting for response to {"name":"visit","args":["http://market64.localtest.me:57445/users/sign_in"]}. It's possible that this happened because something took a very long time (for example a page load was slow). If so, setting the Poltergeist :timeout option to a higher value will help (see the docs for details). If increasing the timeout does not help, this is probably a bug in Poltergeist - please report it to the issue tracker.
