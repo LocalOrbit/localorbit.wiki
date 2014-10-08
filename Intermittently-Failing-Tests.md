@@ -196,3 +196,16 @@
                        rspec ./spec/features/selling/add_product_spec.rb:477 # Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
 
                        Randomized with seed 13331
+
+***
+
+
+    https://circleci.com/gh/LocalOrbit/localorbit/311
+
+      1) Adding a product a seller belonging to multiple organizations maintains delivery schedule changes on error
+        Failure/Error: expect(page).to have_unchecked_field("Make product available on all market delivery dates")
+          expected to find field "Make product available on all market delivery dates" that is not checked but there were no matches. Also found "", which matched the selector but not all filters.
+        # ./spec/features/selling/add_product_spec.rb:508:in `block (3 levels) in <top (required)>'
+
+    Finished in 7 minutes 7 seconds (files took 5.43 seconds to load)
+    503 examples, 1 failure
