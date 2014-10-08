@@ -161,7 +161,7 @@
     Finished in 7 minutes 27 seconds (files took 4.82 seconds to load)
     274 examples, 1 failure
 
-    ***
+***
 
       1) Editing a product delivery schedules single market membership allows all delivery schedules to be unselected
         Failure/Error: sign_in_as(user)
@@ -177,7 +177,7 @@
     Finished in 7 minutes 31 seconds (files took 5.07 seconds to load)
     286 examples, 1 failure
 
-    ***
+***
 
     (on the cloud VM, Oct 1: )
 
