@@ -17,7 +17,7 @@ Task for cleaning up old Payment and order history data left in the database, af
 * Username: `vagrant`
 * Password: (see Anna)
 
-To login via ssh, you an either
+To login via SSH, you can either...
 
 * `ssh vagrant@107.170.160.9` from the command-line, if you're familiar with cmd-line ssh tools, or...
 * Use the Windows app [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) 
