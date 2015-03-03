@@ -47,7 +47,7 @@ The commands to find an Order by its order number, and to update payment status 
     order.payment_status   # Shows the current order status; useful for double checking.  Does NOT affect order.
     order.items.where(payment_status: "refunded").count  # Tells you how many items are marked "refunded".  Does NOT affect order.
     order.items.where(payment_status: "refunded").each do |item| item.update(payment_status: "paid") end  # Any items with "refunded" status are now updated to "paid".  Affects all matching order items immediately.
-    order.update(payment_status: "refunded")   # The order's payment status is now "paid".  Affects order immediately.
+    order.update(payment_status: "paid")   # The order's payment status is now "paid".  Affects order immediately.
 
 NOTE: The "#" symbols delineate comments; you may cut-n-paste safely along with the rest of the command, or omit them entirely.
 
