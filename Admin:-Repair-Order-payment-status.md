@@ -16,7 +16,7 @@ How to use the Heroku Toolbelt Rails console to find an Order and update its pay
 
 * IP Address: `107.170.160.9`
 * Username: `vagrant`
-* Password: (see Anna)
+* Password: (see Anna for shared dev password)
 
 To login via SSH, you can either...
 
