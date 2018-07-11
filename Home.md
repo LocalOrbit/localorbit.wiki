@@ -10,7 +10,3 @@ Welcome to the localorbit wiki!
 * [[Players|players]]
 * [[Plans|plans]]
 * [[Product Management|product_management]]
-
-Admin / Maintenance:
-
-* [[Admin: Cleanup Failed Refunds]]
